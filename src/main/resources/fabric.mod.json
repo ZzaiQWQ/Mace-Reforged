@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "macereforged",
+  "version": "${version}",
+  "name": "Mace Reforged",
+  "description": "Throwable mace with boomerang return and lightning effects!",
+  "authors": ["Mace Reforged Contributors"],
+  "contact": {},
+  "license": "GPL-3.0-only",
+  "icon": "assets/macereforged/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.macereforged.MaceReforgedMod"],
+    "client": ["com.macereforged.MaceReforgedModClient"]
+  },
+  "mixins": ["macereforged.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

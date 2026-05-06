@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+gradle/wrapper/gradle-*.zip
+
+# IDE / editor output
+bin/
+.idea/
+.vscode/
+*.iml
+
+# Minecraft dev runtime data
+run/
+
+# Java / JVM output
+*.class
+hs_err_pid*
+replay_pid*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db

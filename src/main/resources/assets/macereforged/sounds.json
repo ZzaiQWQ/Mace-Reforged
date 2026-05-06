@@ -1,0 +1,11 @@
+{
+  "mace_throw": {
+    "sounds": ["macereforged:mace_throw"]
+  },
+  "mace_return": {
+    "sounds": ["macereforged:mace_return"]
+  },
+  "mace_hit": {
+    "sounds": ["macereforged:mace_hit"]
+  }
+}
